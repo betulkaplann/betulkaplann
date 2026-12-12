@@ -5,7 +5,7 @@
 - 5+ years in financial control and FP&A: budgeting, reporting and consolidation across 6 markets and currencies
 - Published research on **DeFi lending protocols** (2 papers)
 - Interested in the **economics of payments** (adoption, resilience, pricing) and **payments data** (fraud, transaction patterns)
-- Based in Jönköping, Sweden · open to analyst roles and thesis collaborations
+- Based in Sweden · open to analyst roles and thesis collaborations
 
 ### Tools
 **Analytics:** Python (pandas, statsmodels, scikit-learn, Matplotlib, Plotly, Jupyter) · SQL (DuckDB) · Stata · R · Excel / Power Query · Power BI · SAP
